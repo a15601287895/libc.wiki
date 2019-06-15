@@ -1,4 +1,4 @@
-原文链接：https://www.freebuf.com/articles/system/91527.html
+原文地址：https://www.freebuf.com/articles/system/91527.html
 
 原创作者：ysyy
 
@@ -37,7 +37,7 @@ bins：存储多个双向链表。意义上和堆块头部的双向链表一样�
 
 一整个堆的结构大体如下：
 
-![](https://img-blog.csdnimg.cn/20190613151452230.png)
+![](https://img-blog.csdnimg.cn/20190615141023870.png)
 
 ### 1.2 堆块结构
 
